@@ -28,7 +28,7 @@ Enjoys reading books regularly and discovering new books.
 * She expects to be able to manage her cart before purchasing and to receive email notification when she pays for an order.
 * She expects to be able to manage her account details such as password, delivery address and delete her account if she so chooses.
 
-## Book Store Administrator (Admin)
+## Book Store Administrator (admin)
 Wants to be able to efficiently and easily manage the book store.
 * She wants the ability to view lists of books, edit book entries, add new books to the store and update stock count.
 * She wants the ability to sort by stock number, so she can see what books are low in stock.
