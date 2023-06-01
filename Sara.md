@@ -1,5 +1,0 @@
-# Jane
-
-# Part 2
-
-# Part 3
